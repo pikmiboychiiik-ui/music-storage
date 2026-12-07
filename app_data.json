@@ -3638,16 +3638,16 @@
     }
   ],
   "appUpdate": {
-    "version": "1.0.64",
-    "versionCode": 352,
-    "apkUrl": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/app-release-v1.0.64.apk",
-    "releaseNotes": "бебеббебееб",
+    "version": "1.0.65",
+    "versionCode": 1,
+    "apkUrl": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/app-release-v1.0.65.apk",
+    "releaseNotes": "No release notes provided",
     "forceUpdate": true,
     "isBeta": false,
-    "publishedAt": "2026-07-29T18:16:48.282Z",
-    "downloads": 28,
-    "fileSize": "13834200",
-    "checksum": "66b42b5b93903d1e83af99e747e5b7a5e2387be04d849a69d62e1d74558de252"
+    "publishedAt": "2026-12-07T22:00:51.505Z",
+    "downloads": 29,
+    "fileSize": "13793956",
+    "checksum": "56ff0f12d0258311a743341d912cf9a3d881d780ed4b728ab85b7ae74d22ef1f"
   },
   "collections": [],
   "likes": {
