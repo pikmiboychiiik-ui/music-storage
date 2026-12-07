@@ -246,7 +246,23 @@
           "title": "Hello, my name is Baby",
           "url": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/tracks/1780749777166_SHAWTY_0_Hello__my_name_is_Baby.mp3",
           "mood": "energetic",
-          "lyrics": [],
+          "lyrics": [
+            {
+              "time": 0,
+              "text": "",
+              "effects": []
+            },
+            {
+              "time": 6.25934,
+              "text": "Вязкая вторичность окутала мир.",
+              "effects": []
+            },
+            {
+              "time": 9.017469,
+              "text": "В эти тёмные времена они перестали любить музыку.",
+              "effects": []
+            }
+          ],
           "uploadStatus": "uploaded",
           "moodData": {
             "happy": 0.3,
