@@ -2475,7 +2475,148 @@
           "title": "GARBAGE",
           "url": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/tracks/1783100382728_0.mp3",
           "mood": "epic",
-          "lyrics": [],
+          "lyrics": [
+            {
+              "time": 34.25,
+              "text": "Beauty in garbage, beauty in garbage",
+              "effects": []
+            },
+            {
+              "time": 39.9,
+              "text": "Take what it gives you this time",
+              "effects": []
+            },
+            {
+              "time": 50.1,
+              "text": "Every collision, civilization",
+              "effects": []
+            },
+            {
+              "time": 55.4,
+              "text": "Collapses and what do you find",
+              "effects": []
+            },
+            {
+              "time": 62.8,
+              "text": "Wake up the neighbors and stop the police",
+              "effects": []
+            },
+            {
+              "time": 66.1,
+              "text": "Then from committing murderous crimes",
+              "effects": []
+            },
+            {
+              "time": 72.6,
+              "text": "When a girl has combusted and her water is fishless",
+              "effects": []
+            },
+            {
+              "time": 76.2,
+              "text": "The earthquakes are hour-long strikes",
+              "effects": []
+            },
+            {
+              "time": 82.4,
+              "text": "Sirens are pleasing, gunshots are pleasing",
+              "effects": []
+            },
+            {
+              "time": 86.1,
+              "text": "The sound of the church bells and hymns",
+              "effects": []
+            },
+            {
+              "time": 92.3,
+              "text": "Why Jesus save me, you'll scream like a baby",
+              "effects": []
+            },
+            {
+              "time": 96.2,
+              "text": "Your water is cheap bottled wine",
+              "effects": []
+            },
+            {
+              "time": 102.4,
+              "text": "Wake up the children, their lights dissolve in",
+              "effects": []
+            },
+            {
+              "time": 106.1,
+              "text": "The blood of their addicted aunts",
+              "effects": []
+            },
+            {
+              "time": 112.1,
+              "text": "No surface is left but the floor is still getting",
+              "effects": []
+            },
+            {
+              "time": 116,
+              "text": "To its fellow American man",
+              "effects": []
+            },
+            {
+              "time": 122.1,
+              "text": "Now the temperature's rising all over the sky",
+              "effects": []
+            },
+            {
+              "time": 125.8,
+              "text": "So you better run for the forest",
+              "effects": []
+            },
+            {
+              "time": 131.6,
+              "text": "And we're all out of money, can't purchase no light",
+              "effects": []
+            },
+            {
+              "time": 135.4,
+              "text": "So you better hide what you're glowing",
+              "effects": []
+            },
+            {
+              "time": 141.2,
+              "text": "Look at all your self-indulgent war",
+              "effects": []
+            },
+            {
+              "time": 145.1,
+              "text": "Better make peace with your people",
+              "effects": []
+            },
+            {
+              "time": 150.6,
+              "text": "There can be beauty in trying times",
+              "effects": []
+            },
+            {
+              "time": 154.8,
+              "text": "We can push through all the evil",
+              "effects": []
+            },
+            {
+              "time": 200.4,
+              "text": "Beauty in garbage, beauty in garbage",
+              "effects": []
+            },
+            {
+              "time": 205.8,
+              "text": "Without it we wouldn't all hear",
+              "effects": []
+            },
+            {
+              "time": 210.2,
+              "text": "Take what it gives you",
+              "effects": []
+            },
+            {
+              "time": 213.5,
+              "text": "Look from above you and build something better this time",
+              "effects": []
+            }
+          ],
           "moodData": {
             "happy": 0.35657017432328325,
             "sad": 0.4987519685498619,
