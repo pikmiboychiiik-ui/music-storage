@@ -246,23 +246,7 @@
           "title": "Hello, my name is Baby",
           "url": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/tracks/1780749777166_SHAWTY_0_Hello__my_name_is_Baby.mp3",
           "mood": "energetic",
-          "lyrics": [
-            {
-              "time": 0,
-              "text": "",
-              "effects": []
-            },
-            {
-              "time": 6.25934,
-              "text": "Вязкая вторичность окутала мир.",
-              "effects": []
-            },
-            {
-              "time": 9.017469,
-              "text": "В эти тёмные времена они перестали любить музыку.",
-              "effects": []
-            }
-          ],
+          "lyrics": [],
           "uploadStatus": "uploaded",
           "moodData": {
             "happy": 0.3,
@@ -3654,16 +3638,16 @@
     }
   ],
   "appUpdate": {
-    "version": "1.0.65",
-    "versionCode": 1,
-    "apkUrl": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/app-release-v1.0.65.apk",
-    "releaseNotes": "No release notes provided",
+    "version": "1.0.66",
+    "versionCode": 111,
+    "apkUrl": "https://raw.githubusercontent.com/pikmiboychiiik-ui/music-storage/main/app-release-v1.0.66.apk",
+    "releaseNotes": "лолкек",
     "forceUpdate": true,
     "isBeta": false,
-    "publishedAt": "2026-12-07T22:00:51.505Z",
-    "downloads": 29,
-    "fileSize": "13793956",
-    "checksum": "56ff0f12d0258311a743341d912cf9a3d881d780ed4b728ab85b7ae74d22ef1f"
+    "publishedAt": "2026-12-08T11:49:15.336Z",
+    "downloads": 30,
+    "fileSize": "13793953",
+    "checksum": "41c577c6ae32e9be297f378a364bfda02d0f35f9a0694a0188ebffaf4e777dda"
   },
   "collections": [],
   "likes": {
